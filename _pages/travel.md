@@ -23,7 +23,7 @@ nav_order: 7
 <div class="section-label">2024</div>
 
 - [KMPB Workshop: Holomorphic Differentials & RTG 2965 “From Geometry to Numbers”](https://indico.desy.de/event/46521/), Berlin, Germany, November 20–22
-- Workshop on Stability Conditions and Enumerative Geometry, University of Liverpool, UK, August 13
+- [One-day Workshop on Stability Conditions and Enumerative Geometry](https://sites.google.com/view/workshopinliverpool), University of Liverpool, UK, August 13
 - [Mirrors in the Midlands 2024](https://sites.google.com/view/tylerkelly/mirrors-in-the-midlands-2024), University of Birmingham, UK, August 6–9
 - [Enumerative Invariants, Quantum Fields and String Theory Correspondences](https://mittag-leffler.se/activities/enumerative-invariants-quantum-fields-and-string-theory-correspondences-2), Institut Mittag-Leffler, Sweden, July 22–26
 - [Algebraic Geometry: Wall Crossing and Moduli Spaces, Varieties and Derived Categories](https://ems.press/journals/owr/articles/14298581), Oberwolfach, Germany, July 7–12
