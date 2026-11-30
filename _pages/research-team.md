@@ -33,14 +33,6 @@ nav_order: 3
       <p class="member-desc">Works on moduli spaces and enumerative geometry, including Bridgeland stability and Donaldson–Thomas invariants.</p>
     </div>
   </div>
-  <div class="member">
-    <img class="member-photo" src="{{ '/assets/img/team/zhao.jpg' | relative_url }}" alt="Yifan Zhao">
-    <div class="member-text">
-      <p class="member-name"><a href="https://www.lsgnt-cdt.ac.uk/students/year/2022">Yifan Zhao</a></p>
-      <p class="member-role">LSGNT PhD student, since October 2022 (second supervisor)</p>
-      <p class="member-desc">Works on enumerative geometry, moduli problems and gauge theory.</p>
-    </div>
-  </div>
 </div>
 
 <div class="section-label">Postdocs</div>
@@ -71,3 +63,9 @@ nav_order: 3
     </div>
   </div>
 </div>
+
+<div class="section-label">Former members</div>
+
+<ul class="former">
+  <li><a href="https://www.lsgnt-cdt.ac.uk/students/year/2022"><b>Yifan Zhao</b></a>, LSGNT PhD student 2022–2026 (second supervisor). Graduated in July 2026, now a postdoc at KTH Royal Institute of Technology.</li>
+</ul>
