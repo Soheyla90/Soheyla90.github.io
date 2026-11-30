@@ -2,16 +2,13 @@
 layout: about
 title: about
 permalink: /
-subtitle: Royal Society University Research Fellow and Professor, <a href='https://www.imperial.ac.uk/mathematics/'>Department of Mathematics</a>, Imperial College London
+subtitle: <a href='https://www.imperial.ac.uk/mathematics/'>Department of Mathematics</a>, Imperial College London
 
 profile:
   align: right
   image: # add your photo as assets/img/prof_pic.jpg and set this to prof_pic.jpg
   image_circular: false
-  more_info: >
-    <p>Department of Mathematics</p>
-    <p>Imperial College London</p>
-    <p>s.feyzbakhsh at imperial.ac.uk</p>
+  more_info:
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
