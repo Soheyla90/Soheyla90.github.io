@@ -40,12 +40,12 @@ latest_posts:
 <div class="section-label">Research grants and funding</div>
 
 <ul class="honors">
-  <li><b>ERC Starting Grant</b>, beginning April 2027</li>
-  <li><b>Leverhulme Prize</b>, 3 years</li>
-  <li><b>Royal Society University Research Fellowship</b>, 2023, 8 years</li>
+  <li><b>ERC Starting Grant</b>, European Research Council, starting April 2027</li>
+  <li><b>Leverhulme Prize</b>, Leverhulme Trust, 3 years, starting December 2026</li>
+  <li><b>Royal Society University Research Fellowship</b>, 8 years from 2023 (£1.34m)</li>
 </ul>
 
-<p class="past-grants">Previously funded by an EPSRC Postdoctoral Fellowship, a Marie Skłodowska-Curie Individual Fellowship and a Chapman Fellowship at Imperial College London.</p>
+<p class="past-grants">Previous funding: EPSRC Postdoctoral Fellowship (2020–2023, £405k), Marie Skłodowska-Curie Individual Fellowship at Paris-Saclay University (2021–2022, €183k), and Chapman Fellowship at Imperial College London (2018–2020).</p>
 
 <div class="section-label">Selected honours</div>
 
