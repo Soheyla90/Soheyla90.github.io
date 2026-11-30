@@ -6,17 +6,17 @@ Personal academic website built with [al-folio](https://github.com/alshedivat/al
 
 | What                   | File                                     |
 | ---------------------- | ---------------------------------------- |
-| Bio, research interests, sidebar info | `_pages/about.md`         |
+| Home page (title, research interests, grants, honours) | `_pages/about.md` |
 | Publications (BibTeX)  | `_bibliography/papers.bib` (`selected = {true}` puts a paper on the home page) |
-| News                   | `_news/*.md` (one file per item)         |
-| CV                     | `_data/cv.yml`, PDF link in `_pages/cv.md` |
-| Research team          | `_pages/research-team.md`                |
+| Short bio              | `_pages/bio.md`                          |
+| Travel (upcoming and past) | `_pages/travel.md`                   |
+| Research team (photos in `assets/img/team/`) | `_pages/research-team.md` |
 | Teaching               | `_pages/teaching.md`                     |
-| Profile photo          | add `assets/img/prof_pic.jpg`, then set `image: prof_pic.jpg` in `_pages/about.md` |
+| Profile photo          | `assets/img/prof_pic.jpg`                |
 | Email / social links   | `_data/socials.yml`                      |
 | Site name, URL, theme  | `_config.yml`                            |
 
-Every push to `main` runs `.github/workflows/deploy.yml`, which builds the site and publishes it to the `gh-pages` branch.
+The deploy workflow (`.github/workflows/deploy.yml`) only runs when started by hand from the Actions tab, so pushing to `main` does not publish anything.
 
 ## Local preview
 
