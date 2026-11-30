@@ -300,3 +300,9 @@ article > p:not(.address), .clearfix > p:not(.address) { text-align: left; }
 .past-grants, article > p:not(.address):not(.hero-addr):not(.hero-role) { text-align: justify !important; hyphens: auto; }
 
 .post article p:not(.hero-addr):not(.hero-role) { text-align: justify !important; }
+
+.publications { font-size: 0.9rem; }
+.publications .title { font-size: 0.95rem; }
+
+.post-header .post-description { text-align: left !important; }
+.publications .col-sm-8 { flex: 0 0 82% !important; max-width: 82% !important; }
