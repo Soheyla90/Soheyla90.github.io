@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /research-team/
-title: Research team
+title: Research Team
 nav: true
 nav_order: 3
 ---
