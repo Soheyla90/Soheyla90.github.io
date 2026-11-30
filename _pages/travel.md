@@ -8,6 +8,8 @@ nav_order: 7
 
 <div class="section-label">2026</div>
 
+- [Workshop on Moduli of Curves, Abelian Varieties and K3 Surfaces](https://erdoscenter.renyi.hu/events/workshop-moduli-curves-abelian-varieties-and-k3-surfaces), Erdős Center, Rényi Institute, Budapest, Hungary, August 31 – September 4
+- [Moduli Spaces in Algebraic Geometry](https://www.mfo.de/occasion/2629/www_view), Oberwolfach, Germany, July 12–17
 - [Final conference HyperK](https://www.erc-hyperk.org/post/final-conference-hyperk), Paris Jussieu, France, May 11–13
 - [77th British Mathematical Colloquium](https://www.cantab.net/users/t.logvinenko/2026-bmc), Cardiff University, UK, March 30 – April 2
 - [Stability Conditions and Related Topics](https://sites.google.com/view/workshop-in-liverpool), University of Liverpool, UK, March 23–25
