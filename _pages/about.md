@@ -56,11 +56,3 @@ latest_posts:
   <li><b>Whitehead Prize</b>, London Mathematical Society, 2023</li>
   <li><b>EMS PhD Prize</b>, best PhD dissertation in the mathematical sciences at Scottish universities, 2019</li>
 </ul>
-
-<div class="section-label">Upcoming travel</div>
-
-<ul class="trips">
-  <li><span class="when">Dec 14–18, 2026</span><span class="what"><a href="https://www.matrix-inst.org.au/events/bps-states-and-calabi-yau-categories/">BPS States and Calabi–Yau Categories</a>, MATRIX research program, Melbourne, Australia</span></li>
-</ul>
-
-<p class="upcoming-empty">See all past conferences on the <a href="{{ '/travel/' | relative_url }}">Travel</a> page.</p>
