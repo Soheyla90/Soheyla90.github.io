@@ -263,3 +263,9 @@ footer .container { text-align: center; }
 .section-label { clear: both; }
 
 .past-grants { text-align: center; color: var(--global-text-color-light) !important; font-size: 0.95rem; }
+
+/* Sections aligned left */
+.section-label { text-align: left !important; }
+ul.honors, article ul { display: block !important; margin-left: 0 !important; margin-right: 0 !important; padding-left: 1.1rem; }
+.past-grants { text-align: left !important; }
+article > p:not(.address), .clearfix > p:not(.address) { text-align: left; }
