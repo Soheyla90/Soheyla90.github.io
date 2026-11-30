@@ -30,6 +30,16 @@ latest_posts:
   <li>My research lies in <b>algebraic geometry</b>: Bridgeland stability conditions on triangulated categories and wall-crossing, Brill-Noether theory of vector bundles over curves, and Donaldson-Thomas theory.</li>
 </ul>
 
+<div class="section-label">Research grants and funding</div>
+
+<ul class="honors">
+  <li><b>ERC Starting Grant</b>, beginning April 2027</li>
+  <li><b>Leverhulme Prize</b>, 3 years</li>
+  <li><b>Royal Society University Research Fellowship</b>, 2023, 8 years</li>
+</ul>
+
+<p class="past-grants">Previously funded by an EPSRC Postdoctoral Fellowship, a Marie Skłodowska-Curie Individual Fellowship and a Chapman Fellowship at Imperial College London.</p>
+
 <div class="section-label">Selected honours</div>
 
 <ul class="honors">
@@ -38,14 +48,4 @@ latest_posts:
   <li><b>Boris Dubrovin Medal</b>, SISSA</li>
   <li><b>Whitehead Prize</b>, London Mathematical Society, 2023</li>
   <li><b>EMS PhD Prize</b>, best PhD dissertation in the mathematical sciences at Scottish universities, 2019</li>
-</ul>
-
-<div class="section-label">Research grants and funding</div>
-
-<ul class="honors">
-  <li><b>ERC Starting Grant</b>, beginning April 2027</li>
-  <li><b>Royal Society University Research Fellowship</b>, 2023, 8 years (£1.34m)</li>
-  <li><b>EPSRC Postdoctoral Fellowship</b>, 2020, 3 years (£405k)</li>
-  <li><b>Marie Skłodowska-Curie Individual Fellowship</b>, 2020, 2 years (€183k)</li>
-  <li><b>Chapman Fellowship</b>, Imperial College London, 2018–2020</li>
 </ul>
