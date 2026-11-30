@@ -14,7 +14,7 @@ nav_order: 3
     <div class="member-text">
       <p class="member-name"><a href="https://www.lsgnt-cdt.ac.uk/students/year/2025#student-398">Edward Young</a></p>
       <p class="member-role">LSGNT PhD student, since October 2025</p>
-      <p class="member-desc">Works on moduli spaces and derived categories of coherent sheaves. His master's thesis at Bonn was on Quot schemes of Brauer-twisted sheaves.</p>
+      <p class="member-desc">Works on Kuznetsov components of Fano threefolds.</p>
     </div>
   </div>
   <div class="member">
@@ -22,7 +22,7 @@ nav_order: 3
     <div class="member-text">
       <p class="member-name">Aliaksandra Novik</p>
       <p class="member-role">PhD student, since October 2024</p>
-      <p class="member-desc">Works on Brill–Noether theory and vector bundles on curves lying on K3 surfaces, including Butler's conjecture for K3 curves.</p>
+      <p class="member-desc">Works on Brill–Noether theory and coherent systems on curves.</p>
     </div>
   </div>
   <div class="member">
@@ -30,7 +30,7 @@ nav_order: 3
     <div class="member-text">
       <p class="member-name"><a href="https://www.lsgnt-cdt.ac.uk/students/year/2024">Ashesh Bati</a></p>
       <p class="member-role">LSGNT PhD student, since October 2024</p>
-      <p class="member-desc">Works on moduli spaces and enumerative geometry, including Bridgeland stability and Donaldson–Thomas invariants.</p>
+      <p class="member-desc">Works on K3 surfaces and higher-dimensional hyperkähler varieties.</p>
     </div>
   </div>
 </div>
