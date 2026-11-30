@@ -269,3 +269,16 @@ footer .container { text-align: center; }
 ul.honors, article ul { display: block !important; margin-left: 0 !important; margin-right: 0 !important; padding-left: 1.1rem; }
 .past-grants { text-align: left !important; }
 article > p:not(.address), .clearfix > p:not(.address) { text-align: left; }
+
+/* Top block: left-aligned, larger photo on the right */
+.post-header, .post-header .desc { text-align: left !important; }
+.address { text-align: left !important; }
+.profile { max-width: 230px !important; width: 230px !important; margin-left: 2rem; }
+/* Section titles: bold, larger, normal case */
+.section-label {
+  font-size: 1.35rem !important;
+  font-weight: 700 !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+  color: var(--global-text-color) !important;
+}

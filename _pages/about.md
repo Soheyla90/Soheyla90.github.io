@@ -26,9 +26,7 @@ latest_posts:
 
 <div class="section-label">Research interests</div>
 
-<ul class="honors">
-  <li>My research lies in <b>algebraic geometry</b>: Bridgeland stability conditions on triangulated categories and wall-crossing, Brill-Noether theory of vector bundles over curves, and Donaldson-Thomas theory.</li>
-</ul>
+<p>My research lies in <b>algebraic geometry</b>: Bridgeland stability conditions on triangulated categories and wall-crossing, Brill-Noether theory of vector bundles over curves, and Donaldson-Thomas theory.</p>
 
 <div class="section-label">Research grants and funding</div>
 
