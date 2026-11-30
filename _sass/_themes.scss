@@ -306,3 +306,13 @@ article > p:not(.address), .clearfix > p:not(.address) { text-align: left; }
 
 .post-header .post-description { text-align: left !important; }
 .publications .col-sm-8 { flex: 0 0 82% !important; max-width: 82% !important; }
+
+// Research team cards
+.team { display: flex; flex-direction: column; gap: 1.4rem; margin: 1rem 0 2rem; }
+.team .member { display: flex; align-items: flex-start; gap: 1.2rem; }
+.team .member-photo { flex: 0 0 96px; width: 96px; height: 96px; border-radius: 50%; object-fit: cover; }
+.team .member-initials { display: flex; align-items: center; justify-content: center; background: var(--global-divider-color); color: var(--global-text-color-light); font-size: 1.6rem; font-weight: 600; letter-spacing: 0.05em; }
+.team .member-text p { margin: 0; text-align: left !important; }
+.team .member-name { font-weight: 700; font-size: 1.05rem; }
+.team .member-role { color: var(--global-text-color-light); font-size: 0.9rem; margin-bottom: 0.25rem !important; }
+.team .member-desc { font-size: 0.95rem; }
