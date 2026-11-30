@@ -294,3 +294,9 @@ article > p:not(.address), .clearfix > p:not(.address) { text-align: left; }
 .hero-addr { margin: 0 0 0.6rem; line-height: 1.55; color: var(--global-text-color-light) !important; text-align: left !important; }
 .hero-photo { width: 180px; height: 180px; object-fit: cover; border-radius: 6px; flex: none; box-shadow: 0 6px 18px rgba(0,0,0,.35); }
 @media (max-width: 576px) { .hero { flex-direction: column-reverse; align-items: flex-start; } }
+
+/* More side space; justified paragraphs */
+.container, .navbar .container, footer .container { max-width: 680px !important; padding-left: 2rem !important; padding-right: 2rem !important; }
+.past-grants, article > p:not(.address):not(.hero-addr):not(.hero-role) { text-align: justify !important; hyphens: auto; }
+
+.post article p:not(.hero-addr):not(.hero-role) { text-align: justify !important; }
