@@ -12,60 +12,78 @@ nav_order: 7
 
 <div class="section-label">2026</div>
 
-- [Workshop on Moduli of Curves, Abelian Varieties and K3 Surfaces](https://erdoscenter.renyi.hu/events/workshop-moduli-curves-abelian-varieties-and-k3-surfaces), Erdős Center, Rényi Institute, Budapest, Hungary, August 31 – September 4
-- [Moduli Spaces in Algebraic Geometry](https://www.mfo.de/occasion/2629/www_view), Oberwolfach, Germany, July 12–17
-- [Final conference HyperK](https://www.erc-hyperk.org/post/final-conference-hyperk), Paris Jussieu, France, May 11–13
-- [77th British Mathematical Colloquium](https://www.cantab.net/users/t.logvinenko/2026-bmc), Cardiff University, UK, March 30 – April 2
-- [Stability Conditions and Related Topics](https://sites.google.com/view/workshop-in-liverpool), University of Liverpool, UK, March 23–25
-- [Homological Algebra in Algebraic Geometry and Representation Theory](https://sites.google.com/view/homalg), Agerola, Italy, March 2–6
+<ul class="trips">
+  <li><span class="when">Aug 31 – Sep 4</span><span class="what"><a href="https://erdoscenter.renyi.hu/events/workshop-moduli-curves-abelian-varieties-and-k3-surfaces">Workshop on Moduli of Curves, Abelian Varieties and K3 Surfaces</a>, Erdős Center, Rényi Institute, Budapest, Hungary</span></li>
+  <li><span class="when">Jul 12–17</span><span class="what"><a href="https://www.mfo.de/occasion/2629/www_view">Moduli Spaces in Algebraic Geometry</a>, Oberwolfach, Germany</span></li>
+  <li><span class="when">May 11–13</span><span class="what"><a href="https://www.erc-hyperk.org/post/final-conference-hyperk">Final conference HyperK</a>, Paris Jussieu, France</span></li>
+  <li><span class="when">Mar 30 – Apr 2</span><span class="what"><a href="https://www.cantab.net/users/t.logvinenko/2026-bmc">77th British Mathematical Colloquium</a>, Cardiff University, UK</span></li>
+  <li><span class="when">Mar 23–25</span><span class="what"><a href="https://sites.google.com/view/workshop-in-liverpool">Stability Conditions and Related Topics</a>, University of Liverpool, UK</span></li>
+  <li><span class="when">Mar 2–6</span><span class="what"><a href="https://sites.google.com/view/homalg">Homological Algebra in Algebraic Geometry and Representation Theory</a>, Agerola, Italy</span></li>
+</ul>
 
 <div class="section-label">2025</div>
 
-- [BrAG VII: The British Algebraic Geometers](https://heilbronn.ac.uk/2025/06/16/vii-brag-2025/), University of Nottingham, UK, September 10–12
-- [Representations, Moduli and Duality – Closing Conference](https://memento.epfl.ch/event/representations-moduli-and-duality-closing-confe-2), EPFL, Lausanne, Switzerland, August 18–22
-- [Workshop on Derived Categories, Noncommutative Geometry and Deformation Theory](https://sites.google.com/view/cetraro2025), Cetraro, Italy, July 7–11
-- [Current Trends in Calabi–Yau Moduli](https://irma.math.unistra.fr/~lfu/Activities/Conference-Moduli-Strasbourg.html), Strasbourg, France, June 10–13
+<ul class="trips">
+  <li><span class="when">Sep 10–12</span><span class="what"><a href="https://heilbronn.ac.uk/2025/06/16/vii-brag-2025/">BrAG VII: The British Algebraic Geometers</a>, University of Nottingham, UK</span></li>
+  <li><span class="when">Aug 18–22</span><span class="what"><a href="https://memento.epfl.ch/event/representations-moduli-and-duality-closing-confe-2">Representations, Moduli and Duality – Closing Conference</a>, EPFL, Lausanne, Switzerland</span></li>
+  <li><span class="when">Jul 7–11</span><span class="what"><a href="https://sites.google.com/view/cetraro2025">Workshop on Derived Categories, Noncommutative Geometry and Deformation Theory</a>, Cetraro, Italy</span></li>
+  <li><span class="when">Jun 10–13</span><span class="what"><a href="https://irma.math.unistra.fr/~lfu/Activities/Conference-Moduli-Strasbourg.html">Current Trends in Calabi–Yau Moduli</a>, Strasbourg, France</span></li>
+</ul>
 
 <div class="section-label">2024</div>
 
-- [KMPB Workshop: Holomorphic Differentials & RTG 2965 “From Geometry to Numbers”](https://indico.desy.de/event/46521/), Berlin, Germany, November 20–22
-- [One-day Workshop on Stability Conditions and Enumerative Geometry](https://sites.google.com/view/workshopinliverpool), University of Liverpool, UK, August 13
-- [Mirrors in the Midlands 2024](https://sites.google.com/view/tylerkelly/mirrors-in-the-midlands-2024), University of Birmingham, UK, August 6–9
-- [Enumerative Invariants, Quantum Fields and String Theory Correspondences](https://mittag-leffler.se/activities/enumerative-invariants-quantum-fields-and-string-theory-correspondences-2), Institut Mittag-Leffler, Sweden, July 22–26
-- [Algebraic Geometry: Wall Crossing and Moduli Spaces, Varieties and Derived Categories](https://ems.press/journals/owr/articles/14298581), Oberwolfach, Germany, July 7–12
-- [Equivariant Methods in Geometry](https://www.newton.ac.uk/event/emgw01/), Isaac Newton Institute, Cambridge, UK, January 8–12
+<ul class="trips">
+  <li><span class="when">Nov 20–22</span><span class="what"><a href="https://indico.desy.de/event/46521/">KMPB Workshop: Holomorphic Differentials & RTG 2965 “From Geometry to Numbers”</a>, Berlin, Germany</span></li>
+  <li><span class="when">Aug 13</span><span class="what"><a href="https://sites.google.com/view/workshopinliverpool">One-day Workshop on Stability Conditions and Enumerative Geometry</a>, University of Liverpool, UK</span></li>
+  <li><span class="when">Aug 6–9</span><span class="what"><a href="https://sites.google.com/view/tylerkelly/mirrors-in-the-midlands-2024">Mirrors in the Midlands 2024</a>, University of Birmingham, UK</span></li>
+  <li><span class="when">Jul 22–26</span><span class="what"><a href="https://mittag-leffler.se/activities/enumerative-invariants-quantum-fields-and-string-theory-correspondences-2">Enumerative Invariants, Quantum Fields and String Theory Correspondences</a>, Institut Mittag-Leffler, Sweden</span></li>
+  <li><span class="when">Jul 7–12</span><span class="what"><a href="https://ems.press/journals/owr/articles/14298581">Algebraic Geometry: Wall Crossing and Moduli Spaces, Varieties and Derived Categories</a>, Oberwolfach, Germany</span></li>
+  <li><span class="when">Jan 8–12</span><span class="what"><a href="https://www.newton.ac.uk/event/emgw01/">Equivariant Methods in Geometry</a>, Isaac Newton Institute, Cambridge, UK</span></li>
+</ul>
 
 <div class="section-label">2023</div>
 
-- [33rd London–Paris Number Theory Seminar](https://www.imo.universite-paris-saclay.fr/~matthew.morrow/PLNTS/PLNTSarchive.html), Imperial College London, UK, June 12–14
-- [Berlin–Hannover Algebraic Geometry Workshop](https://www.math.hu-berlin.de/~www-ag/BerlinHannoverWorkshop.html), Humboldt-Universität zu Berlin, Germany, May 11–12
-- [Refined Invariants in Moduli Theory](https://sites.google.com/view/workshop--sissa/home), SISSA, Trieste, Italy, May 2–5
+<ul class="trips">
+  <li><span class="when">Jun 12–14</span><span class="what"><a href="https://www.imo.universite-paris-saclay.fr/~matthew.morrow/PLNTS/PLNTSarchive.html">33rd London–Paris Number Theory Seminar</a>, Imperial College London, UK</span></li>
+  <li><span class="when">May 11–12</span><span class="what"><a href="https://www.math.hu-berlin.de/~www-ag/BerlinHannoverWorkshop.html">Berlin–Hannover Algebraic Geometry Workshop</a>, Humboldt-Universität zu Berlin, Germany</span></li>
+  <li><span class="when">May 2–5</span><span class="what"><a href="https://sites.google.com/view/workshop--sissa/home">Refined Invariants in Moduli Theory</a>, SISSA, Trieste, Italy</span></li>
+</ul>
 
 <div class="section-label">2022</div>
 
-- Workshop on Derived Categories and Birational Geometry, University of Milan, Italy, June 30 – July 1
-- [School on Moduli Spaces and Stability Conditions](https://gecogedi.dimai.unifi.it/event/1115/), CIRM, Levico Terme (Trento), Italy, June 5–10
-- [Helvetic Algebraic Geometry Seminar (HAGS) 2022](https://indico.global/event/9599/), Les Diablerets, Switzerland, June 5–10
-- [Workshop: Curves and K3 Surfaces](https://mathematics.uni-bonn.de/hcm/events/2022/workshop_curves_and_k3_surfaces), Hausdorff Center for Mathematics, Bonn, Germany, May 9–12
-- [Workshop on Quivers, Calabi–Yau Threefolds and DT Invariants](https://indico.in2p3.fr/event/24629/), Institut Henri Poincaré, Paris, France, April 11–15
+<ul class="trips">
+  <li><span class="when">Jun 30 – Jul 1</span><span class="what">Workshop on Derived Categories and Birational Geometry, University of Milan, Italy</span></li>
+  <li><span class="when">Jun 5–10</span><span class="what"><a href="https://gecogedi.dimai.unifi.it/event/1115/">School on Moduli Spaces and Stability Conditions</a>, CIRM, Levico Terme (Trento), Italy</span></li>
+  <li><span class="when">Jun 5–10</span><span class="what"><a href="https://indico.global/event/9599/">Helvetic Algebraic Geometry Seminar (HAGS) 2022</a>, Les Diablerets, Switzerland</span></li>
+  <li><span class="when">May 9–12</span><span class="what"><a href="https://mathematics.uni-bonn.de/hcm/events/2022/workshop_curves_and_k3_surfaces">Workshop: Curves and K3 Surfaces</a>, Hausdorff Center for Mathematics, Bonn, Germany</span></li>
+  <li><span class="when">Apr 11–15</span><span class="what"><a href="https://indico.in2p3.fr/event/24629/">Workshop on Quivers, Calabi–Yau Threefolds and DT Invariants</a>, Institut Henri Poincaré, Paris, France</span></li>
+</ul>
 
 <div class="section-label">2021</div>
 
-- [Arithmetic and Geometry of Varieties with Trivial Canonical Bundle](https://sites.google.com/view/trivialcanonicalbundle), Oslo, Norway, December 14–16
-- [Moduli Spaces and Logarithmic Geometry](https://mittag-leffler.se/activities/moduli-and-algebraic-cycles), workshop of the programme Moduli and Algebraic Cycles, Institut Mittag-Leffler, Sweden, November 15–19
+<ul class="trips">
+  <li><span class="when">Dec 14–16</span><span class="what"><a href="https://sites.google.com/view/trivialcanonicalbundle">Arithmetic and Geometry of Varieties with Trivial Canonical Bundle</a>, Oslo, Norway</span></li>
+  <li><span class="when">Nov 15–19</span><span class="what"><a href="https://mittag-leffler.se/activities/moduli-and-algebraic-cycles">Moduli Spaces and Logarithmic Geometry</a>, workshop of the programme Moduli and Algebraic Cycles, Institut Mittag-Leffler, Sweden</span></li>
+</ul>
 
 <div class="section-label">2019</div>
 
-- [School on Bridgeland Stability](https://warwick.ac.uk/fac/sci/maths/research/events/2019-20/sbs), University of Warwick, UK, December 16–20
-- [Summer School: Moduli and Stability Conditions](https://sites.google.com/site/moduli2019hannover/home), Leibniz Universität Hannover, Germany, July 29 – August 2
-- [Kodaira Weekend Workshop in Algebraic Geometry](https://sites.google.com/site/gmplboro/agww), Loughborough University, UK, March 15–16
+<ul class="trips">
+  <li><span class="when">Dec 16–20</span><span class="what"><a href="https://warwick.ac.uk/fac/sci/maths/research/events/2019-20/sbs">School on Bridgeland Stability</a>, University of Warwick, UK</span></li>
+  <li><span class="when">Jul 29 – Aug 2</span><span class="what"><a href="https://sites.google.com/site/moduli2019hannover/home">Summer School: Moduli and Stability Conditions</a>, Leibniz Universität Hannover, Germany</span></li>
+  <li><span class="when">Mar 15–16</span><span class="what"><a href="https://sites.google.com/site/gmplboro/agww">Kodaira Weekend Workshop in Algebraic Geometry</a>, Loughborough University, UK</span></li>
+</ul>
 
 <div class="section-label">2018</div>
 
-- [Recent Progress in the Arithmetic and Geometry of K3 Surfaces](http://www.math.unipd.it/~ernesto/k3/index.html), Povo (Trento), Italy, July 11–13
+<ul class="trips">
+  <li><span class="when">Jul 11–13</span><span class="what"><a href="http://www.math.unipd.it/~ernesto/k3/index.html">Recent Progress in the Arithmetic and Geometry of K3 Surfaces</a>, Povo (Trento), Italy</span></li>
+</ul>
 
 <div class="section-label">2017</div>
 
-- Seminario di Natale 2017: Workshop in Algebraic Geometry, University of Milan, Italy, December 18–19
-- [GAeL XXV: Géométrie Algébrique en Liberté](http://gael-math.org/), University of Bath, UK, June 26–30
-- [British Isles Graduate Workshop: Higgs Bundles, Algebraic and Differential Geometric Perspectives](http://wwwf.imperial.ac.uk/~at515/bigworkshop.html), Isle of Wight, UK, April 2–8
+<ul class="trips">
+  <li><span class="when">Dec 18–19</span><span class="what">Seminario di Natale 2017: Workshop in Algebraic Geometry, University of Milan, Italy</span></li>
+  <li><span class="when">Jun 26–30</span><span class="what"><a href="http://gael-math.org/">GAeL XXV: Géométrie Algébrique en Liberté</a>, University of Bath, UK</span></li>
+  <li><span class="when">Apr 2–8</span><span class="what"><a href="http://wwwf.imperial.ac.uk/~at515/bigworkshop.html">British Isles Graduate Workshop: Higgs Bundles, Algebraic and Differential Geometric Perspectives</a>, Isle of Wight, UK</span></li>
+</ul>

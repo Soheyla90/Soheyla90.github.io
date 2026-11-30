@@ -324,3 +324,9 @@ article > p:not(.address), .clearfix > p:not(.address) { text-align: left; }
 .post:has(.hero) article { font-size: 0.93rem; }
 
 .upcoming-empty { color: var(--global-text-color-light); font-style: italic; }
+
+// Travel list: date column first
+ul.trips { list-style: none; padding-left: 0; margin: 0.6rem 0 1.4rem; }
+ul.trips li { display: flex; gap: 1rem; margin-bottom: 0.45rem; text-align: left; }
+ul.trips .when { flex: 0 0 8.5rem; color: var(--global-text-color-light); white-space: nowrap; }
+ul.trips .what { flex: 1; }
