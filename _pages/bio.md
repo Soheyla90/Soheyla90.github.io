@@ -13,5 +13,3 @@ I moved to the [University of Edinburgh](https://www.ed.ac.uk/) for my PhD (2014
 I joined [Imperial College London](https://www.imperial.ac.uk/) in 2018 as a Chapman Fellow, followed by an EPSRC Postdoctoral Fellowship and a Marie Skłodowska-Curie Fellowship at [Paris-Saclay University](https://www.universite-paris-saclay.fr/en). In 2023 I was awarded a Royal Society University Research Fellowship, and I am now a Royal Society University Research Fellow and Professor at Imperial.
 
 Outside mathematics, I spend my time with my little daughter, Tina.
-
-My full CV is available as a [PDF](https://drive.google.com/file/d/1XmyNJBBrm6vbRmNYHcJu2ueCL-mRGC1p/view?usp=drive_link).
