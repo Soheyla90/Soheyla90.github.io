@@ -331,3 +331,9 @@ ul.trips li { display: flex; gap: 1rem; margin-bottom: 0.45rem; text-align: left
 ul.trips .when { flex: 0 0 8.5rem; color: var(--global-text-color-light); white-space: nowrap; }
 ul.trips .what { flex: 1; }
 .post:not(:has(.hero)) ul.trips { font-size: 0.9rem; }
+
+// Bio: family photo
+.bio-family { display: flex; gap: 1.5rem; align-items: center; margin-top: 1.5rem; }
+.bio-family p { flex: 1; margin: 0; }
+.bio-family img { flex: 0 0 200px; width: 200px; border-radius: 8px; }
+@media (max-width: 576px) { .bio-family { flex-direction: column; } .bio-family img { width: 70%; flex-basis: auto; } }

@@ -12,4 +12,7 @@ I moved to the [University of Edinburgh](https://www.ed.ac.uk/) for my PhD (2014
 
 I joined [Imperial College London](https://www.imperial.ac.uk/) in 2018 as a Chapman Fellow, followed by an EPSRC Postdoctoral Fellowship and a Marie Skłodowska-Curie Fellowship at [Paris-Saclay University](https://www.universite-paris-saclay.fr/en). In 2023 I was awarded a Royal Society University Research Fellowship, and I am now a Royal Society University Research Fellow and Professor at Imperial.
 
-Outside mathematics, I spend my time with my little daughter, Tina.
+<div class="bio-family">
+  <p>Away from research, most of my time goes to my daughter Tina, who has already discovered that a whiteboard in a maths department is a wonderful place to draw.</p>
+  <img src="{{ '/assets/img/tina.jpg' | relative_url }}" alt="Tina drawing on a whiteboard full of mathematics">
+</div>
