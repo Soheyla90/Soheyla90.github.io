@@ -71,7 +71,7 @@ nav_order: 3
     <img class="member-photo" src="{{ '/assets/img/team/zhao.jpg' | relative_url }}" alt="Yifan Zhao">
     <div class="member-text">
       <p class="member-name"><a href="https://www.lsgnt-cdt.ac.uk/students/year/2022">Yifan Zhao</a></p>
-      <p class="member-role">LSGNT PhD student 2022–2026 (second supervisor)</p>
+      <p class="member-role">LSGNT PhD student 2022–2026, co-supervised (I was his second supervisor)</p>
       <p class="member-desc">Graduated in July 2026, now a postdoc at KTH Royal Institute of Technology.</p>
     </div>
   </div>
