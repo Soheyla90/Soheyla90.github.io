@@ -1,0 +1,5 @@
+# Map coauthor last names (lowercase) to homepages, e.g.
+# "thomas":
+#   - firstname: ["Richard", "Richard P.", "R."]
+#     url: https://...
+{}
