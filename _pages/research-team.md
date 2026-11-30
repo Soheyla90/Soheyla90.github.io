@@ -43,7 +43,7 @@ nav_order: 3
     <div class="member-text">
       <p class="member-name"><a href="https://sites.google.com/view/chengyiran">Yiran Cheng</a></p>
       <p class="member-role">Postdoc, since September 2025</p>
-      <p class="member-desc">Works on Bridgeland stability conditions on triangulated categories, both their construction and their applications, such as wall-crossing. PhD from the University of Strasbourg and Fudan University.</p>
+      <p class="member-desc">Works on Bridgeland stability conditions on triangulated categories, both their construction and their applications, such as wall-crossing. PhD from the University of Strasbourg and Fudan University (2025).</p>
     </div>
   </div>
   <div class="member">
