@@ -2,11 +2,11 @@
 layout: about
 title: about
 permalink: /
-subtitle: <b>Professor</b>, <a href='https://www.imperial.ac.uk/mathematics/'>Department of Mathematics</a>, Imperial College London
+subtitle:
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image:
   image_circular: false
   more_info:
 
@@ -22,7 +22,16 @@ latest_posts:
   enabled: false
 ---
 
-<p class="address">Department of Mathematics<br>Imperial College London<br>London, UK<br>s.feyzbakhsh [at] imperial.ac.uk</p>
+<div class="hero">
+  <div class="hero-text">
+    <h1 class="hero-name"><b>Soheyla</b> Feyzbakhsh</h1>
+    <p class="hero-role">Royal Society Research Fellow and Professor</p>
+    <p class="hero-addr"><a href="https://www.imperial.ac.uk/mathematics/">Department of Mathematics</a><br>Imperial College London<br>London, UK</p>
+    <p class="hero-addr">s.feyzbakhsh [at] imperial.ac.uk</p>
+  </div>
+  <img class="hero-photo" src="{{ '/assets/img/prof_pic.jpg' | relative_url }}" alt="Soheyla Feyzbakhsh">
+</div>
+
 
 <div class="section-label">Research interests</div>
 

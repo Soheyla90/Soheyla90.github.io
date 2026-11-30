@@ -282,3 +282,15 @@ article > p:not(.address), .clearfix > p:not(.address) { text-align: left; }
   text-transform: none !important;
   color: var(--global-text-color) !important;
 }
+
+/* Narrower page with side margins */
+.container, .navbar .container, footer .container { max-width: 760px !important; padding-left: 1.5rem !important; padding-right: 1.5rem !important; }
+
+/* Home page hero */
+.post:has(.hero) .post-header { display: none; }
+.hero { display: flex; align-items: center; justify-content: space-between; gap: 2rem; margin: 1rem 0 0.5rem; }
+.hero-name { font-size: 2.6rem; font-weight: 300; margin: 0 0 0.4rem; }
+.hero-role { font-size: 1.1rem; margin: 0 0 0.9rem; }
+.hero-addr { margin: 0 0 0.6rem; line-height: 1.55; color: var(--global-text-color-light) !important; text-align: left !important; }
+.hero-photo { width: 180px; height: 180px; object-fit: cover; border-radius: 6px; flex: none; box-shadow: 0 6px 18px rgba(0,0,0,.35); }
+@media (max-width: 576px) { .hero { flex-direction: column-reverse; align-items: flex-start; } }
