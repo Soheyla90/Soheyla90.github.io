@@ -243,7 +243,7 @@ ul.honors li { margin-bottom: 0.45rem; }
 
 ul li { margin-bottom: 0.35rem; }
 
-.profile { max-width: 170px; float: none !important; margin: 0 auto 1rem !important; display: block; }
+.profile { max-width: 170px; margin-left: 1.5rem; }
 
 /* Centered layout */
 .container { max-width: 780px; }
@@ -257,3 +257,7 @@ ul.honors, article ul { display: table; margin-left: auto; margin-right: auto; }
 .navbar .navbar-collapse-main { justify-content: center !important; text-align: center; }
 .navbar .navbar-menu-list { margin-left: 0 !important; }
 footer .container { text-align: center; }
+
+.address { text-align: center; line-height: 1.6; margin-top: 0.5rem; }
+
+.section-label { clear: both; }
