@@ -28,12 +28,12 @@ My full CV (which may be slightly out of date) is available as a [PDF](https://d
 
 <div class="section-label">Awards and fellowships</div>
 
-- **2023**: Royal Society University Research Fellowship for 8 years, total value £1,335,803.12
+- **2023**: Royal Society University Research Fellowship (8 years)
 - **2023**: LMS Whitehead Prize
-- **2020**: EPSRC Postdoctoral 3-year Fellowship, total value £405,382.00
-- **2020**: Marie Skłodowska-Curie Individual 2-year Fellowship, total value €183,454.80
+- **2020**: EPSRC Postdoctoral 3-year Fellowship
+- **2020**: Marie Skłodowska-Curie Individual 2-year Fellowship
 - **2019**: EMS PhD Prize (best PhD dissertation in Mathematical sciences at all Scottish universities)
-- **2018**: Two-year Chapman Fellowship, Department of Mathematics, Imperial College, 2018–2020 (£5,000 research expenses + salary)
+- **2018**: Two-year Chapman Fellowship, Department of Mathematics, Imperial College, 2018–2020
 - **2016**: Postgraduate Essay Prize, University of Edinburgh
 - **2014**: ERC Funding and EGR Scholarship (2014–2018), University of Edinburgh
 - **2011**: Third Prize, International Mathematics Competition, Blagoevgrad, Bulgaria
