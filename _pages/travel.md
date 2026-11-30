@@ -6,6 +6,10 @@ nav: true
 nav_order: 7
 ---
 
+<div class="section-label">Upcoming</div>
+
+<p class="upcoming-empty">Upcoming trips will be listed here.</p>
+
 <div class="section-label">2026</div>
 
 - [Workshop on Moduli of Curves, Abelian Varieties and K3 Surfaces](https://erdoscenter.renyi.hu/events/workshop-moduli-curves-abelian-varieties-and-k3-surfaces), Erdős Center, Rényi Institute, Budapest, Hungary, August 31 – September 4

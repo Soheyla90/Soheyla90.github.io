@@ -56,3 +56,7 @@ latest_posts:
   <li><b>Whitehead Prize</b>, London Mathematical Society, 2023</li>
   <li><b>EMS PhD Prize</b>, best PhD dissertation in the mathematical sciences at Scottish universities, 2019</li>
 </ul>
+
+<div class="section-label">Upcoming travel</div>
+
+<p class="upcoming-empty">Upcoming trips will be listed here. See all past conferences on the <a href="{{ '/travel/' | relative_url }}">Travel</a> page.</p>
