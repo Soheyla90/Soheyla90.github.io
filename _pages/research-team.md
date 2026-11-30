@@ -43,7 +43,7 @@ nav_order: 3
     <div class="member-text">
       <p class="member-name"><a href="https://sites.google.com/view/chengyiran">Yiran Cheng</a></p>
       <p class="member-role">Postdoc, since September 2025</p>
-      <p class="member-desc">Works on Bridgeland stability conditions on triangulated categories, both their construction and their applications, such as wall-crossing. PhD from the University of Strasbourg and Fudan University, co-supervised by Lie Fu and Zhiyuan Li.</p>
+      <p class="member-desc">Works on Bridgeland stability conditions on triangulated categories, both their construction and their applications, such as wall-crossing. PhD from the University of Strasbourg and Fudan University.</p>
     </div>
   </div>
   <div class="member">
@@ -51,7 +51,7 @@ nav_order: 3
     <div class="member-text">
       <p class="member-name"><a href="https://sites.google.com/view/robert-hanson/home">Robert Hanson</a></p>
       <p class="member-role">Marie Skłodowska-Curie Fellow, since July 2025</p>
-      <p class="member-desc">Works on the geometric Langlands programme and non-abelian Hodge theory, particularly Higgs bundles. PhD from Instituto Superior Técnico, Lisbon (2024), supervised by Emilio Franco.</p>
+      <p class="member-desc">Works on the geometric Langlands programme and non-abelian Hodge theory, particularly Higgs bundles. PhD from Instituto Superior Técnico, Lisbon (2024).</p>
     </div>
   </div>
   <div class="member">
@@ -59,7 +59,7 @@ nav_order: 3
     <div class="member-text">
       <p class="member-name"><a href="https://aarobotis.github.io/">Alekos Robotis</a></p>
       <p class="member-role">Postdoc, since September 2026</p>
-      <p class="member-desc">Works on derived categories and moduli spaces, especially Bridgeland stability conditions and their links to mathematical physics. PhD from Cornell University (2025), supervised by Daniel Halpern-Leistner.</p>
+      <p class="member-desc">Works on derived categories and moduli spaces, especially Bridgeland stability conditions and their links to mathematical physics. PhD from Cornell University (2025).</p>
     </div>
   </div>
 </div>
