@@ -319,3 +319,6 @@ article > p:not(.address), .clearfix > p:not(.address) { text-align: left; }
 
 .former { padding-left: 1.1rem; }
 .former li { margin-bottom: 0.4rem; text-align: left; }
+
+// Slightly smaller text on the home page
+.post:has(.hero) article { font-size: 0.93rem; }
