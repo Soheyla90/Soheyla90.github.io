@@ -18,7 +18,7 @@ nav_order: 3
     </div>
   </div>
   <div class="member">
-    <span class="member-photo member-initials">AN</span>
+    <img class="member-photo" src="{{ '/assets/img/team/novik.jpg' | relative_url }}" alt="Aliaksandra Novik">
     <div class="member-text">
       <p class="member-name">Aliaksandra Novik</p>
       <p class="member-role">PhD student, since October 2024</p>
@@ -55,7 +55,7 @@ nav_order: 3
     </div>
   </div>
   <div class="member">
-    <span class="member-photo member-initials">AR</span>
+    <img class="member-photo" src="{{ '/assets/img/team/robotis.jpg' | relative_url }}" alt="Alekos Robotis">
     <div class="member-text">
       <p class="member-name"><a href="https://aarobotis.github.io/">Alekos Robotis</a></p>
       <p class="member-role">Postdoc, since September 2026</p>
