@@ -243,4 +243,17 @@ ul.honors li { margin-bottom: 0.45rem; }
 
 ul li { margin-bottom: 0.35rem; }
 
-.profile { max-width: 170px; }
+.profile { max-width: 170px; float: none !important; margin: 0 auto 1rem !important; display: block; }
+
+/* Centered layout */
+.container { max-width: 780px; }
+.post-header, .post-header .desc, .post-header .post-description { text-align: center; }
+.section-label { text-align: center; }
+.pill-row { justify-content: center; }
+.publications h2 { text-align: center; }
+article > p, .clearfix > p { text-align: center; }
+ul.honors, article ul { display: table; margin-left: auto; margin-right: auto; }
+.navbar .container { justify-content: center; }
+.navbar .navbar-collapse-main { justify-content: center !important; text-align: center; }
+.navbar .navbar-menu-list { margin-left: 0 !important; }
+footer .container { text-align: center; }

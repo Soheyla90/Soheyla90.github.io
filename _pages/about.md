@@ -6,7 +6,7 @@ subtitle: <b>Professor</b>, <a href='https://www.imperial.ac.uk/mathematics/'>De
 
 profile:
   align: right
-  image: # add your photo as assets/img/prof_pic.jpg and set this to prof_pic.jpg
+  image: prof_pic.jpg
   image_circular: false
   more_info:
 
