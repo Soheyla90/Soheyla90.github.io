@@ -6,7 +6,7 @@ nav: true
 nav_order: 5
 ---
 
-I did my undergraduate studies at Ferdowsi University of Mashhad in Iran, where I completed a double degree in pure mathematics and electrical engineering (2008–2013). I then spent a year at the Abdus Salam International Centre for Theoretical Physics (ICTP) in Trieste, Italy, on its Postgraduate Diploma Programme in Mathematics, working on moduli of quiver representations.
+I did my undergraduate studies at Ferdowsi University of Mashhad in Iran, where I completed a double degree in pure mathematics and electrical engineering (2008–2013). I then spent a year at the Abdus Salam International Centre for Theoretical Physics (ICTP) in Trieste, Italy, on its Postgraduate Diploma Programme in Mathematics, where I wrote my final research thesis on moduli of representations of quivers, supervised by Lothar Göttsche and Tarig Abdelgadir.
 
 I moved to the University of Edinburgh for my PhD (2014–2018), supervised by Arend Bayer, with a thesis on Bridgeland stability conditions, Brill–Noether theory and Mukai's program. My thesis was awarded the EMS PhD Prize for the best PhD dissertation in the mathematical sciences at Scottish universities.
 
