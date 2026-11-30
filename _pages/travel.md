@@ -8,7 +8,9 @@ nav_order: 7
 
 <div class="section-label">Upcoming</div>
 
-<p class="upcoming-empty">Upcoming trips will be listed here.</p>
+<ul class="trips">
+  <li><span class="when">Dec 7–18, 2026</span><span class="what"><a href="https://www.matrix-inst.org.au/events/bps-states-and-calabi-yau-categories/">BPS States and Calabi–Yau Categories</a>, MATRIX research program, Melbourne, Australia</span></li>
+</ul>
 
 <div class="section-label">2026</div>
 
