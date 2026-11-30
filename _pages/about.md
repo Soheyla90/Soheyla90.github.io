@@ -41,7 +41,7 @@ latest_posts:
 
 <ul class="honors">
   <li><b>ERC Starting Grant</b>, European Research Council, starting April 2027</li>
-  <li><b>Leverhulme Prize</b>, Leverhulme Trust, 3 years, starting December 2026</li>
+  <li><b>Philip Leverhulme Prize</b>, Leverhulme Trust, 3 years, starting December 2026</li>
   <li><b>Royal Society University Research Fellowship</b>, 8 years from 2023</li>
 </ul>
 
