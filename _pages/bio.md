@@ -1,0 +1,17 @@
+---
+layout: page
+permalink: /bio/
+title: Short Bio
+nav: true
+nav_order: 5
+---
+
+I did my undergraduate studies at Ferdowsi University of Mashhad in Iran, where I completed a double degree in pure mathematics and electrical engineering (2008–2013). I then spent a year at the Abdus Salam International Centre for Theoretical Physics (ICTP) in Trieste, Italy, on its Postgraduate Diploma Programme in Mathematics, working on moduli of quiver representations.
+
+I moved to the University of Edinburgh for my PhD (2014–2018), supervised by Arend Bayer, with a thesis on Bridgeland stability conditions, Brill–Noether theory and Mukai's program. My thesis was awarded the EMS PhD Prize for the best PhD dissertation in the mathematical sciences at Scottish universities.
+
+After a short postdoc in Edinburgh, I joined Imperial College London in 2018 as a Chapman Fellow, followed by an EPSRC Postdoctoral Fellowship and a Marie Skłodowska-Curie Fellowship at Paris-Saclay University. In 2023 I was awarded a Royal Society University Research Fellowship, and I am now a Royal Society University Research Fellow and Professor at Imperial.
+
+Outside mathematics, I spend my time with my little daughter, Tina.
+
+My full CV is available as a [PDF](https://drive.google.com/file/d/1XmyNJBBrm6vbRmNYHcJu2ueCL-mRGC1p/view?usp=drive_link).
