@@ -8,7 +8,7 @@ nav: false
 <div class="section-label">Upcoming</div>
 
 <ul class="trips">
-  <li><span class="when">28 June – 2 July 2027</span><span class="what"><a href="https://sites.google.com/view/agatoxford2027/home">Moduli Spaces and Counting Invariants</a>, Mathematical Institute, University of Oxford. Co-organised with Hülya Argüz, Pierrick Bousseau and Richard Thomas.</span></li>
+  <li><span class="when">28 June – 2 July 2027</span><span class="what"><a href="https://sites.google.com/view/agatoxford2027/home">Moduli Spaces and Counting Invariants</a>, Mathematical Institute, University of Oxford. Co-organised with Hülya Argüz and Pierrick Bousseau.</span></li>
 </ul>
 
 <div class="section-label">Past</div>
