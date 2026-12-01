@@ -40,9 +40,9 @@ latest_posts:
 <div class="section-label">Research grants and funding</div>
 
 <ul class="honors">
-  <li><b>ERC Starting Grant</b>, European Research Council, starting April 2027</li>
-  <li><b>Philip Leverhulme Prize</b>, Leverhulme Trust, 3 years, starting December 2026</li>
-  <li><b>Royal Society University Research Fellowship</b>, 8 years from 2023</li>
+  <li><b><a href="https://www.imperial.ac.uk/news/articles/2026/imperial-scientists-win-prestigious-erc-starting-grants-for-ambitious-ideas/" target="_blank" rel="noopener">ERC Starting Grant</a></b>, European Research Council, starting April 2027</li>
+  <li><b><a href="https://www.leverhulme.ac.uk/news/2026PLP" target="_blank" rel="noopener">Philip Leverhulme Prize</a></b>, Leverhulme Trust, 3 years, starting December 2026</li>
+  <li><b><a href="https://royalsociety.org/news/2023/10/early-career-researchers-funding-2023/" target="_blank" rel="noopener">Royal Society University Research Fellowship</a></b>, 8 years from 2023</li>
 </ul>
 
 <p class="past-grants">Previous funding: EPSRC Postdoctoral Fellowship (2020–2023), Marie Skłodowska-Curie Individual Fellowship at Paris-Saclay University (2021–2022), and Chapman Fellowship at Imperial College London (2018–2020).</p>
@@ -50,9 +50,9 @@ latest_posts:
 <div class="section-label">Selected honours</div>
 
 <ul class="honors">
-  <li><b>Oswald Veblen Prize in Geometry</b>, American Mathematical Society, 2025 (with Richard Thomas)</li>
-  <li><b>Adams Prize</b>, University of Cambridge, 2024 (shared with Nick Sheridan)</li>
-  <li><b>Boris Dubrovin Medal</b>, SISSA, 2024</li>
-  <li><b>Whitehead Prize</b>, London Mathematical Society, 2023</li>
-  <li><b>EMS PhD Prize</b>, best PhD dissertation in the mathematical sciences at Scottish universities, 2019</li>
+  <li><b><a href="https://www.imperial.ac.uk/news/258373/imperial-mathematicians-veblen-prize-counting-theory/" target="_blank" rel="noopener">Oswald Veblen Prize in Geometry</a></b>, American Mathematical Society, 2025 (with Richard Thomas)</li>
+  <li><b><a href="https://www.maths.cam.ac.uk/adamsprize" target="_blank" rel="noopener">Adams Prize</a></b>, University of Cambridge, 2024 (shared with Nick Sheridan)</li>
+  <li><b><a href="https://www2.sissa.it/node/26083" target="_blank" rel="noopener">Boris Dubrovin Medal</a></b>, SISSA, 2024</li>
+  <li><b><a href="https://lms.ac.uk/2023-lms-prize-winners" target="_blank" rel="noopener">Whitehead Prize</a></b>, London Mathematical Society, 2023</li>
+  <li><b><a href="https://www.ems.ac.uk/2020/02/ems-phd-thesis-prize-winner-2019/" target="_blank" rel="noopener">EMS PhD Prize</a></b>, best PhD dissertation in the mathematical sciences at Scottish universities, 2019</li>
 </ul>
