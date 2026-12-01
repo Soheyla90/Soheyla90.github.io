@@ -358,3 +358,9 @@ ul.trips .what { flex: 1; }
 
 /* No footer line */
 footer[role="contentinfo"] { display: none !important; }
+
+/* Slightly larger body text, same on every page */
+.post article, .post:has(.hero) article, .post:has(.bio-family) article { font-size: 0.97rem; }
+.post:not(:has(.hero)) ul.trips, .publications, .publications .title { font-size: 0.97rem; }
+.team .member-desc, .team .member-role { font-size: 0.97rem; }
+.team .member-name { font-size: 1.02rem; }
