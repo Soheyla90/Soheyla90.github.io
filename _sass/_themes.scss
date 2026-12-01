@@ -345,3 +345,10 @@ ul.trips .what { flex: 1; }
 .event-photo{display:block;width:100%;margin:0.6rem 0 1.2rem;border-radius:8px}
 .post:has(.event-photo) ul.trips .what{text-align:justify;hyphens:auto}
 .post:has(.event-photo) ul.trips .when{flex-basis:10.5rem}
+
+/* Consistent typography across pages: body 0.9rem, headings as section labels */
+.post article, .post:has(.hero) article, .post:has(.bio-family) article { font-size: 0.9rem; }
+.publications .title { font-size: 0.9rem; }
+.publications h2.bibliography { text-align: left !important; font-size: 1.35rem !important; font-weight: 700 !important; color: var(--global-text-color) !important; }
+.team .member-name { font-size: 0.95rem; }
+.team .member-desc, .team .member-role { font-size: 0.9rem; }
