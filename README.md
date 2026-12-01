@@ -12,7 +12,6 @@ Personal academic website built with [al-folio](https://github.com/alshedivat/al
 | Travel (upcoming and past) | `_pages/travel.md`                   |
 | Research team (photos in `assets/img/team/`) | `_pages/research-team.md` |
 | Teaching               | `_pages/teaching.md`                     |
-| Research visits        | `_pages/research-visits.md`              |
 | Seminars at Imperial   | `_pages/seminars.md`                     |
 | Conference organisation| `_pages/organisation.md`                 |
 | Outreach               | `_pages/outreach.md`                     |

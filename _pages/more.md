@@ -7,8 +7,6 @@ dropdown: true
 children:
   - title: Teaching
     permalink: /teaching/
-  - title: Research visits
-    permalink: /research-visits/
   - title: Seminars at Imperial
     permalink: /seminars/
   - title: Conference organisation
