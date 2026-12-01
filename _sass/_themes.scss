@@ -338,4 +338,4 @@ ul.trips .what { flex: 1; }
 .bio-family img { flex: 0 0 200px; width: 200px; border-radius: 8px; }
 @media (max-width: 576px) { .bio-family { flex-direction: column; } .bio-family img { width: 70%; flex-basis: auto; } }
 
-img.bio-top{float:right;width:180px;max-width:40%;margin:0.3rem 0 1rem 1.5rem;border-radius:8px}
+.bio-intro{display:flex;gap:1.5rem;align-items:stretch;margin-bottom:1rem}.bio-intro p{flex:1;margin:0}.bio-intro img{width:200px;flex:0 0 200px;object-fit:cover;border-radius:8px;background:#fff}@media(max-width:576px){.bio-intro{flex-direction:column}.bio-intro img{width:100%;flex:none;max-height:240px;object-fit:contain}}
