@@ -337,3 +337,5 @@ ul.trips .what { flex: 1; }
 .bio-family p { flex: 1; margin: 0; }
 .bio-family img { flex: 0 0 200px; width: 200px; border-radius: 8px; }
 @media (max-width: 576px) { .bio-family { flex-direction: column; } .bio-family img { width: 70%; flex-basis: auto; } }
+
+img.bio-top{display:block;margin:0 auto 1.5rem;width:300px;max-width:80%;border-radius:8px}
