@@ -355,3 +355,6 @@ ul.trips .what { flex: 1; }
 
 /* Wider content column */
 .container, .navbar .container, footer .container { max-width: 840px !important; padding-left: 1.5rem !important; padding-right: 1.5rem !important; }
+
+/* No footer line */
+footer[role="contentinfo"] { display: none !important; }
