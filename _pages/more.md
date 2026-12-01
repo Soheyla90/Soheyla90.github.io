@@ -1,6 +1,6 @@
 ---
 layout: page
-title: '<span class="nav-bars" aria-label="More activities">&#9776;</span>'
+title: '<span class="nav-bars" aria-hidden="true">&#9776;</span> More activities'
 nav: true
 nav_order: 8
 dropdown: true
