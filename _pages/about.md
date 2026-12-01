@@ -52,7 +52,7 @@ latest_posts:
 <ul class="honors">
   <li><b>Oswald Veblen Prize in Geometry</b>, American Mathematical Society, 2025 (with Richard Thomas)</li>
   <li><b>Adams Prize</b>, University of Cambridge, 2024 (shared with Nick Sheridan)</li>
-  <li><b>Boris Dubrovin Medal</b>, SISSA</li>
+  <li><b>Boris Dubrovin Medal</b>, SISSA, 2024</li>
   <li><b>Whitehead Prize</b>, London Mathematical Society, 2023</li>
   <li><b>EMS PhD Prize</b>, best PhD dissertation in the mathematical sciences at Scottish universities, 2019</li>
 </ul>
