@@ -467,3 +467,12 @@ html { font-size: 17.5px; }
   body { padding-left: 380px !important; }
   .navbar { width: 380px !important; padding: 3rem 2.4rem 3rem 4.6rem !important; }
 }
+/* Sidebar panel itself shifted right; page black continues to its left */
+@media (min-width: 900px){
+  body { padding-left: 430px !important; }
+  .navbar { left: 90px !important; width: 330px !important; padding: 3rem 2.2rem !important; border-left: 1px solid #262626 !important; }
+}
+@media (min-width: 900px) and (max-width: 1250px){
+  body { padding-left: 350px !important; }
+  .navbar { left: 20px !important; }
+}
