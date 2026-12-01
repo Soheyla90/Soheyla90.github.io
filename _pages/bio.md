@@ -6,10 +6,7 @@ nav: true
 nav_order: 5
 ---
 
-<div class="bio-intro">
-  <p>I did my undergraduate studies at Ferdowsi University of Mashhad in Iran, where I completed a double degree in pure mathematics and electrical engineering (2008–2013). I then spent a year at the <a href="https://www.ictp.it/">Abdus Salam International Centre for Theoretical Physics (ICTP)</a> in Trieste, Italy, on its Postgraduate Diploma Programme in Mathematics, where I wrote my final research thesis on moduli of representations of quivers, supervised by <a href="https://www.ictp.it/member/lothar-gottsche">Lothar Göttsche</a> and <a href="https://www.lboro.ac.uk/departments/maths/staff/academic/tarig-abdelgadir/">Tarig Abdelgadir</a>.</p>
-  <img src="{{ '/assets/img/drawn-light.png' | relative_url }}" alt="Line drawing portrait">
-</div>
+I did my undergraduate studies at Ferdowsi University of Mashhad in Iran, where I completed a double degree in pure mathematics and electrical engineering (2008–2013). I then spent a year at the [Abdus Salam International Centre for Theoretical Physics (ICTP)](https://www.ictp.it/) in Trieste, Italy, on its Postgraduate Diploma Programme in Mathematics, where I wrote my final research thesis on moduli of representations of quivers, supervised by [Lothar Göttsche](https://www.ictp.it/member/lothar-gottsche) and [Tarig Abdelgadir](https://www.lboro.ac.uk/departments/maths/staff/academic/tarig-abdelgadir/).
 
 I moved to the [University of Edinburgh](https://www.ed.ac.uk/) for my PhD (2014–2018), supervised by [Arend Bayer](https://webhomes.maths.ed.ac.uk/~abayer/), with a thesis on Bridgeland stability conditions, Brill–Noether theory and Mukai's program. My thesis was awarded the EMS PhD Prize for the best PhD dissertation in the mathematical sciences at Scottish universities.
 

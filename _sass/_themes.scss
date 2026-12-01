@@ -340,5 +340,4 @@ ul.trips .what { flex: 1; }
 
 
 
-.bio-intro{display:flex;gap:3rem;align-items:center;margin-bottom:1rem}.bio-intro p{flex:1;margin:0}.bio-intro img{flex:0 0 160px;width:160px;margin-right:1rem}@media(max-width:576px){.bio-intro{flex-direction:column}.bio-intro img{flex:none;width:60%}}
-.post:has(.bio-intro) article{font-size:0.9rem}
+.post:has(.bio-family) article{font-size:0.9rem}
