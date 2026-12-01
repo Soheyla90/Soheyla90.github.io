@@ -343,3 +343,5 @@ ul.trips .what { flex: 1; }
 .post:has(.bio-family) article{font-size:0.9rem}
 .navbar .dropdown-menu .dropdown-item{text-align:left;white-space:nowrap}
 .event-photo{display:block;width:100%;margin:0.6rem 0 1.2rem;border-radius:8px}
+.post:has(.event-photo) ul.trips .what{text-align:justify;hyphens:auto}
+.post:has(.event-photo) ul.trips .when{flex-basis:10.5rem}
