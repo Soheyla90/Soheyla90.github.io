@@ -476,3 +476,12 @@ html { font-size: 17.5px; }
   body { padding-left: 350px !important; }
   .navbar { left: 20px !important; }
 }
+/* Sidebar panel further right */
+@media (min-width: 1251px){
+  body { padding-left: 500px !important; }
+  .navbar { left: 160px !important; }
+}
+@media (min-width: 900px) and (max-width: 1250px){
+  body { padding-left: 380px !important; }
+  .navbar { left: 50px !important; }
+}
