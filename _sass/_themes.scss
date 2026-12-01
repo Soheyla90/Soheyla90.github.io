@@ -448,3 +448,11 @@ hr { border-color: #2e2e2e !important; }
 .dropdown-item { color: #d0d0d0 !important; }
 .section-label, h2.bibliography { font-size: 1.15rem !important; letter-spacing: .1em !important; }
 @media (min-width: 900px){ .navbar .dropdown-item { font-size: .97rem !important; padding: .4rem 0 !important; } }
+@media (min-width: 900px){ .container[role="main"] { margin-left: auto !important; margin-right: auto !important; max-width: 860px !important; padding-left: 3rem !important; padding-right: 3rem !important; } }
+/* Slightly larger type everywhere (all rem sizes scale) */
+html { font-size: 17.5px; }
+@media (min-width: 900px){
+  body { padding-left: 330px !important; }
+  .navbar { width: 330px !important; }
+}
+.publications h2.bibliography { font-size: 1.15rem !important; }
