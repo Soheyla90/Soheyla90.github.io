@@ -447,3 +447,4 @@ hr { border-color: #2e2e2e !important; }
 .dropdown-menu { background: #1e1e1e !important; }
 .dropdown-item { color: #d0d0d0 !important; }
 .section-label, h2.bibliography { font-size: 1.15rem !important; letter-spacing: .1em !important; }
+@media (min-width: 900px){ .navbar .dropdown-item { font-size: .97rem !important; padding: .4rem 0 !important; } }
