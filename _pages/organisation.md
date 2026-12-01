@@ -6,9 +6,6 @@ nav: false
 ---
 
 <ul class="trips">
-  <li><span class="when">June 2023</span><span class="what">Co-organiser of a five-day workshop on derived categories, moduli spaces and counting invariants, Imperial College London</span></li>
-  <li><span class="when">Dec 2022</span><span class="what">Co-organiser of an afternoon workshop for Women in Geometry in the UK, Imperial College London</span></li>
-  <li><span class="when">2020 –</span><span class="what">Co-organiser of the algebraic geometry (MAGIC) seminar, Imperial College London</span></li>
-  <li><span class="when">2017–2018</span><span class="what">Co-organiser of an algebraic geometry working seminar, University of Edinburgh</span></li>
-  <li><span class="when">Spring 2017</span><span class="what">Organiser of a derived categories working seminar, University of Edinburgh</span></li>
+  <li><span class="when">June 2023</span><span class="what"><a href="https://sites.google.com/view/derivedfrg/events/imperial-2023">Derived Categories, Moduli Spaces, and Counting Invariants</a>, a five-day workshop at Imperial College London (co-organiser)</span></li>
+  <li><span class="when">Dec 2022</span><span class="what"><a href="https://sites.google.com/view/afternoon-workshop">An afternoon workshop for women in geometry in the UK</a>, Imperial College London (co-organiser)</span></li>
 </ul>

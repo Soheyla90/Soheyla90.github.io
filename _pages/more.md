@@ -11,6 +11,4 @@ children:
     permalink: /seminars/
   - title: Conference organisation
     permalink: /organisation/
-  - title: Outreach
-    permalink: /outreach/
 ---
