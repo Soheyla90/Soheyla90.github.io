@@ -494,3 +494,7 @@ html { font-size: 17.5px; }
 /* honours / grants links */
 ul.honors li b a { color: inherit; text-decoration: none; border-bottom: 1px solid #555; }
 ul.honors li b a:hover { border-bottom-color: #e8e8e8; }
+
+/* sidebar nudged slightly left */
+@media (min-width:1251px){ body{padding-left:470px} .navbar{left:130px} }
+@media (min-width:1400px){ body{padding-left:555px} .navbar{left:215px} }
