@@ -501,8 +501,8 @@ ul.honors li b a:hover { border-bottom-color: #e8e8e8; }
 
 /* equal outer margins: space left of sidebar == space right of text */
 @media (min-width: 900px){
-  :root { --sbL: max(52px, calc((100vw - 1146px) / 2)); }
+  :root { --sbL: max(52px, calc((100vw - 1241px) / 2)); }
   .navbar { left: var(--sbL) !important; }
-  body { padding-left: calc(var(--sbL) + 338px) !important; }
+  body { padding-left: calc(var(--sbL) + 433px) !important; }
   .container[role="main"] { margin-left: 0 !important; margin-right: auto !important; max-width: 860px !important; padding-left: 52px !important; padding-right: 52px !important; }
 }
