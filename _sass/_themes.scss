@@ -506,3 +506,6 @@ ul.honors li b a:hover { border-bottom-color: #e8e8e8; }
   body { padding-left: calc(var(--sbL) + 433px) !important; }
   .container[role="main"] { margin-left: 0 !important; margin-right: auto !important; max-width: 860px !important; padding-left: 52px !important; padding-right: 52px !important; }
 }
+
+/* no duplicate name link in sidebar on inner pages (name already in .sb-id) */
+@media (min-width: 900px){ .navbar .navbar-brand.title { display: none !important; } }
