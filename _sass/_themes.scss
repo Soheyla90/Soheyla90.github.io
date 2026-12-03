@@ -509,3 +509,6 @@ ul.honors li b a:hover { border-bottom-color: #e8e8e8; }
 
 /* no duplicate name link in sidebar on inner pages (name already in .sb-id) */
 @media (min-width: 900px){ .navbar .navbar-brand.title { display: none !important; } }
+
+/* keep "More activities" list open while viewing one of its pages */
+@media (min-width: 900px){ .navbar .nav-item.dropdown.active > .dropdown-menu { display: block !important; } }
